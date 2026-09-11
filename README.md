@@ -1,5 +1,7 @@
 Modified version of ReXGlue SDK that can run Metal Slug XX.
 
+Important notice: No files from Metal Slug XX are stored in this repo. To make this recompilation work, you need to supply your own legal copy of Metal Slug XX.
+
 > [!CAUTION]
 > This project is in early development. Expect things to not work quite right and there to be significant changes and breaking public API updates as development progresses. Contributions and feedback are welcome, but please be aware that the codebase is still evolving rapidly.
 
